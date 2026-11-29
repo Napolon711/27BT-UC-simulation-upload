@@ -1,0 +1,503 @@
+frame: referee_field
+tactical_reference: red
+migration: Legacy geometry rotated by (28-x,15-y); home confirmed own/red by user.
+  Navigation calibration remains separate.
+points:
+- id: 100
+  x: 2.61
+  y: 1.52
+  region: own_low
+  zone: home
+  phases:
+  - outpost
+  - post
+  - late
+- id: 3
+  x: 11.37
+  y: 0.66
+  region: mid
+  zone: hole
+  phases:
+  - outpost
+  - post
+  - late
+- id: 6
+  x: 11.55
+  y: 1.58
+  region: mid
+  zone: hole
+  phases:
+  - outpost
+  - post
+  - late
+- id: 9
+  x: 22.63
+  y: 2.22
+  region: enemy_high
+  zone: harass
+  phases:
+  - outpost
+  - post
+  - late
+- id: 11
+  x: 17.24
+  y: 2.37
+  region: enemy_low
+  zone: harass
+  phases:
+  - outpost
+  - post
+  - late
+- id: 18
+  x: 21.3
+  y: 2.51
+  region: enemy_high
+  zone: harass
+  phases:
+  - outpost
+  - post
+  - late
+- id: 27
+  x: 17.51
+  y: 3.55
+  region: enemy_low
+  zone: harass
+  phases:
+  - outpost
+  - post
+  - late
+- id: 28
+  x: 14.73
+  y: 3.61
+  region: mid
+  zone: patrol
+  phases:
+  - outpost
+  - post
+  - late
+- id: 30
+  x: 13.69
+  y: 3.67
+  region: mid
+  zone: retake
+  phases:
+  - outpost
+  - post
+  - late
+- id: 34
+  x: 7.57
+  y: 4.0
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 40
+  x: 15.4
+  y: 4.45
+  region: mid
+  zone: patrol
+  phases:
+  - outpost
+  - post
+  - late
+- id: 45
+  x: 12.6
+  y: 4.55
+  region: mid
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 47
+  x: 8.39
+  y: 4.68
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 51
+  x: 11.78
+  y: 5.25
+  region: mid
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 53
+  x: 8.94
+  y: 5.35
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 56
+  x: 5.31
+  y: 5.58
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 57
+  x: 4.02
+  y: 5.58
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 63
+  x: 1.82
+  y: 5.76
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 65
+  x: 7.96
+  y: 6.36
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 70
+  x: 16.91
+  y: 7.45
+  region: mid
+  zone: patrol
+  phases:
+  - outpost
+  - post
+  - late
+- id: 75
+  x: 4.31
+  y: 8.05
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 86
+  x: 11.89
+  y: 9.5
+  region: mid
+  zone: retake
+  phases:
+  - outpost
+  - post
+  - late
+- id: 87
+  x: 5.92
+  y: 9.54
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 91
+  x: 2.21
+  y: 9.77
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 95
+  x: 19.26
+  y: 9.99
+  region: enemy_low
+  zone: harass
+  phases:
+  - outpost
+  - post
+  - late
+- id: 97
+  x: 7.57
+  y: 10.05
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 101
+  x: 16.99
+  y: 10.19
+  region: mid
+  zone: patrol
+  phases:
+  - outpost
+  - post
+  - late
+- id: 103
+  x: 12.71
+  y: 10.2
+  region: mid
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 107
+  x: 20.66
+  y: 10.89
+  region: enemy_low
+  zone: harass
+  phases:
+  - outpost
+  - post
+  - late
+- id: 109
+  x: 15.69
+  y: 10.9
+  region: mid
+  zone: outpost
+  phases:
+  - outpost
+  - post
+  - late
+- id: 110
+  x: 9.99
+  y: 10.91
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 114
+  x: 13.65
+  y: 11.15
+  region: mid
+  zone: outpost
+  phases:
+  - outpost
+  - post
+  - late
+- id: 119
+  x: 6.24
+  y: 11.78
+  region: own_high
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 121
+  x: 10.62
+  y: 11.83
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 128
+  x: 12.87
+  y: 12.07
+  region: mid
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 136
+  x: 10.7
+  y: 12.86
+  region: own_low
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 142
+  x: 7.43
+  y: 13.62
+  region: own_high
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 143
+  x: 5.93
+  y: 13.74
+  region: own_high
+  zone: defend
+  phases:
+  - outpost
+  - post
+  - late
+- id: 153
+  x: 17.8
+  y: 14.25
+  region: mid
+  zone: hole
+  phases:
+  - outpost
+  - post
+  - late
+tunnels:
+- name: own_road_tunnel
+  corners:
+  - - 9.82
+    - 3.5
+  - - 8.82
+    - 3.5
+  - - 8.82
+    - 1.0
+  - - 9.82
+    - 1.0
+  center:
+  - 9.32
+  - 2.15
+  align:
+  - p:
+    - 9.32
+    - 3.5
+    region: own_low
+  - p:
+    - 9.32
+    - 1.0
+    region: mid
+- name: enemy_near_tunnel
+  corners:
+  - - 16.5
+    - 1.92
+  - - 12.5
+    - 1.92
+  - - 12.5
+    - 1.16
+  - - 16.5
+    - 1.16
+  center:
+  - 15.37
+  - 1.54
+  align:
+  - p:
+    - 12.5
+    - 1.54
+    region: mid
+  - p:
+    - 16.5
+    - 1.54
+    region: enemy_low
+- name: enemy_far_tunnel
+  corners:
+  - - 15.5
+    - 1.06
+  - - 12.5
+    - 1.06
+  - - 12.5
+    - 0.06
+  - - 15.5
+    - 0.06
+  center:
+  - 14.02
+  - 0.56
+  align:
+  - p:
+    - 12.5
+    - 0.56
+    region: mid
+  - p:
+    - 15.5
+    - 0.56
+    region: enemy_high
+- name: enemy_road_tunnel
+  corners:
+  - - 19.18
+    - 14.0
+  - - 18.18
+    - 14.0
+  - - 18.18
+    - 11.5
+  - - 19.18
+    - 11.5
+  center:
+  - 18.68
+  - 12.85
+  align:
+  - p:
+    - 18.68
+    - 11.5
+    region: enemy_low
+  - p:
+    - 18.68
+    - 14.0
+    region: mid
+- name: own_near_tunnel
+  corners:
+  - - 15.5
+    - 13.84
+  - - 11.5
+    - 13.84
+  - - 11.5
+    - 13.08
+  - - 15.5
+    - 13.08
+  center:
+  - 12.63
+  - 13.46
+  align:
+  - p:
+    - 15.5
+    - 13.46
+    region: mid
+  - p:
+    - 11.5
+    - 13.46
+    region: own_low
+- name: own_far_tunnel
+  corners:
+  - - 15.5
+    - 14.94
+  - - 12.5
+    - 14.94
+  - - 12.5
+    - 13.94
+  - - 15.5
+    - 13.94
+  center:
+  - 13.98
+  - 14.44
+  align:
+  - p:
+    - 15.5
+    - 14.44
+    region: mid
+  - p:
+    - 12.5
+    - 14.44
+    region: own_high
+outposts:
+- - 10.98
+  - 3.6
+- - 17.02
+  - 11.4
+high_ground:
+- - 18.0
+  - 15.0
+- - 10.0
+  - 15.0
+- - 10.0
+  - 0.0
+- - 18.0
+  - 0.0

@@ -1,0 +1,150 @@
+
+== game1: winner=blue score={'red': 80.0, 'blue': 1100.0} err=0 shots={'red': 412, 'blue': 1888}
+  blue-1  dist= 147.9 deck=  0 frozen= 89 tunnels=-
+  blue-3  dist= 174.3 deck=  0 frozen=206 tunnels={'enemy_road': 173}
+  blue-4  dist= 253.2 deck=  0 frozen=344 tunnels={'enemy_road': 17, 'own_near': 393, 'own_far': 347}
+  blue-7  dist= 310.1 deck=  0 frozen= 19 tunnels={'enemy_road': 8}
+  red-1   dist=  77.8 deck=  0 frozen=143 tunnels={'own_road': 88}
+  red-3   dist=  15.9 deck=  0 frozen=357 tunnels={'own_near': 306}
+  red-4   dist=  16.1 deck=  0 frozen=353 tunnels={'own_near': 296}
+  red-7   dist= 127.7 deck=  0 frozen= 30 tunnels=-
+
+== game2: winner=blue score={'red': 210.0, 'blue': 1030.0} err=0 shots={'red': 332, 'blue': 1754}
+  blue-1  dist= 130.4 deck=  0 frozen=130 tunnels=-
+  blue-3  dist=  53.4 deck=353 frozen=319 tunnels={'enemy_road': 8}
+  blue-4  dist= 234.7 deck=  0 frozen=156 tunnels={'enemy_road': 26, 'own_near': 382, 'own_far': 380}
+  blue-7  dist= 279.8 deck=  0 frozen= 73 tunnels={'enemy_road': 36}
+  red-1   dist=  69.6 deck=  0 frozen=143 tunnels={'own_road': 87}
+  red-3   dist=  10.5 deck=402 frozen=379 tunnels=-
+  red-4   dist=   9.7 deck=347 frozen=360 tunnels=-
+  red-7   dist= 129.0 deck=  0 frozen= 28 tunnels=-
+
+== game2_v2fix: winner=blue score={'red': 160.0, 'blue': 1405.0} err=0 shots={'red': 370, 'blue': 1766}
+  blue-1  dist=  73.7 deck=  0 frozen=291 tunnels=-
+  blue-3  dist= 153.4 deck=  3 frozen= 64 tunnels=-
+  blue-4  dist=  86.9 deck=  0 frozen=285 tunnels={'enemy_road': 60, 'own_near': 349, 'own_far': 129}
+  blue-7  dist= 315.2 deck=  0 frozen= 48 tunnels={'enemy_road': 114}
+  red-1   dist=  66.6 deck=  0 frozen=157 tunnels={'own_road': 87}
+  red-3   dist=  41.9 deck=  0 frozen=284 tunnels=-
+  red-4   dist=  30.3 deck=  0 frozen=271 tunnels={'own_near': 130, 'own_far': 128}
+  red-7   dist= 127.8 deck=  0 frozen= 33 tunnels=-
+
+== game44: winner=blue score={'red': 0.0, 'blue': 960.0} err=0 shots={'red': 370, 'blue': 1888}
+  blue-1  dist= 165.1 deck=  0 frozen= 48 tunnels={'enemy_road': 18}
+  blue-3  dist= 140.2 deck=  0 frozen=233 tunnels={'enemy_road': 45}
+  blue-4  dist=  82.5 deck=  0 frozen=233 tunnels={'enemy_road': 30, 'own_near': 367, 'own_far': 353}
+  blue-7  dist= 352.2 deck=  0 frozen= 19 tunnels={'enemy_road': 41, 'own_near': 12}
+  red-1   dist=  72.1 deck=  0 frozen=161 tunnels={'own_road': 87}
+  red-3   dist=  47.9 deck=113 frozen=157 tunnels=-
+  red-4   dist=  58.2 deck=  0 frozen=210 tunnels={'own_near': 364, 'own_far': 304}
+  red-7   dist= 128.5 deck=  0 frozen= 27 tunnels=-
+
+== game45: winner=blue score={'red': 0.0, 'blue': 640.0} err=0 shots={'red': 355, 'blue': 1178}
+  blue-1  dist= 136.9 deck=  0 frozen=114 tunnels=-
+  blue-3  dist= 115.9 deck=  0 frozen=301 tunnels=-
+  blue-4  dist=  62.0 deck=  0 frozen=297 tunnels={'enemy_road': 69, 'own_near': 342, 'own_far': 342}
+  blue-7  dist=  81.3 deck=  0 frozen=254 tunnels={'own_near': 348, 'own_far': 302}
+  red-1   dist=  68.3 deck=  0 frozen=156 tunnels={'own_road': 87}
+  red-3   dist=  97.1 deck=  0 frozen= 89 tunnels=-
+  red-4   dist=  55.6 deck=  0 frozen=278 tunnels={'own_near': 409, 'own_far': 144}
+  red-7   dist= 129.8 deck=  0 frozen= 30 tunnels=-
+
+== game46: winner=blue score={'red': 100.0, 'blue': 1240.0} err=0 shots={'red': 398, 'blue': 1738}
+  blue-1  dist=  96.2 deck=  0 frozen=150 tunnels={'own_near': 229, 'own_far': 228}
+  blue-3  dist=  79.5 deck=262 frozen=253 tunnels=-
+  blue-4  dist=  48.4 deck=  0 frozen=338 tunnels={'enemy_road': 26, 'own_near': 349}
+  blue-7  dist= 282.4 deck= 74 frozen= 57 tunnels={'enemy_road': 7}
+  red-1   dist=  68.8 deck=  0 frozen=155 tunnels={'own_road': 87}
+  red-3   dist= 105.9 deck= 27 frozen=171 tunnels=-
+  red-4   dist=  54.6 deck=  0 frozen=327 tunnels={'own_near': 79, 'own_far': 44}
+  red-7   dist= 126.6 deck=  0 frozen= 29 tunnels=-
+
+== game47: winner=blue score={'red': 100.0, 'blue': 1040.0} err=0 shots={'red': 380, 'blue': 1886}
+  blue-1  dist= 130.3 deck=  0 frozen=121 tunnels=-
+  blue-3  dist= 151.3 deck=  0 frozen=163 tunnels={'enemy_road': 101}
+  blue-4  dist=  91.2 deck=  0 frozen=280 tunnels={'enemy_road': 35, 'own_near': 374, 'own_far': 372}
+  blue-7  dist= 335.1 deck=  0 frozen= 32 tunnels={'enemy_road': 38}
+  red-1   dist=  79.3 deck=  0 frozen=142 tunnels={'own_road': 88}
+  red-3   dist=  47.2 deck=331 frozen=283 tunnels=-
+  red-4   dist=  54.5 deck=  0 frozen=183 tunnels={'own_near': 389, 'own_far': 388}
+  red-7   dist= 127.9 deck=  0 frozen= 28 tunnels=-
+
+== game48: winner=blue score={'red': 15.0, 'blue': 805.0} err=0 shots={'red': 394, 'blue': 1878}
+  blue-1  dist= 108.9 deck=  0 frozen=170 tunnels=-
+  blue-3  dist= 105.0 deck=240 frozen=219 tunnels=-
+  blue-4  dist= 124.2 deck=  0 frozen=162 tunnels={'enemy_road': 21, 'own_near': 389, 'own_far': 360}
+  blue-7  dist= 296.3 deck=  0 frozen= 39 tunnels={'enemy_road': 30}
+  red-1   dist=  67.1 deck=  0 frozen=157 tunnels={'own_road': 88}
+  red-3   dist= 150.3 deck=187 frozen=119 tunnels=-
+  red-4   dist= 120.1 deck=  0 frozen=151 tunnels={'own_near': 385, 'own_far': 367}
+  red-7   dist= 128.2 deck=  0 frozen= 31 tunnels=-
+
+== game49: winner=blue score={'red': 280.0, 'blue': 1040.0} err=0 shots={'red': 422, 'blue': 1692}
+  blue-1  dist=  70.6 deck=  0 frozen=259 tunnels={'enemy_road': 83}
+  blue-3  dist=  64.0 deck=  0 frozen=324 tunnels={'own_near': 278}
+  blue-4  dist= 162.4 deck=  0 frozen=158 tunnels={'enemy_road': 131, 'own_near': 188, 'own_far': 39}
+  blue-7  dist= 238.4 deck=  0 frozen= 99 tunnels={'enemy_road': 121}
+  red-1   dist=  69.3 deck=  0 frozen=137 tunnels={'own_road': 88}
+  red-3   dist=  95.3 deck=114 frozen=158 tunnels=-
+  red-4   dist= 188.3 deck=  0 frozen=109 tunnels={'own_near': 125, 'own_far': 64, 'enemy_near': 206, 'enemy_far': 199}
+  red-7   dist= 125.5 deck=  0 frozen= 24 tunnels=-
+
+== game50: winner=blue score={'red': 0.0, 'blue': 860.0} err=0 shots={'red': 368, 'blue': 1800}
+  blue-1  dist= 130.8 deck=  0 frozen=122 tunnels=-
+  blue-3  dist=  86.8 deck=199 frozen=208 tunnels=-
+  blue-4  dist=  81.3 deck=  0 frozen=282 tunnels={'enemy_road': 31, 'own_near': 380, 'own_far': 359}
+  blue-7  dist= 333.7 deck=  0 frozen= 53 tunnels={'enemy_road': 24}
+  red-1   dist=  71.6 deck=  0 frozen=157 tunnels={'own_road': 88}
+  red-3   dist=  70.6 deck=189 frozen=113 tunnels=-
+  red-4   dist=  59.9 deck=  0 frozen=270 tunnels={'own_near': 350, 'own_far': 325}
+  red-7   dist= 128.2 deck=  0 frozen= 34 tunnels=-
+
+== game51: winner=blue score={'red': 220.0, 'blue': 1325.0} err=0 shots={'red': 368, 'blue': 1852}
+  blue-1  dist= 170.8 deck= 44 frozen= 43 tunnels=-
+  blue-3  dist= 134.6 deck=  0 frozen=265 tunnels=-
+  blue-4  dist= 269.5 deck=  0 frozen=111 tunnels={'enemy_road': 60, 'own_near': 221, 'own_far': 68}
+  blue-7  dist= 308.9 deck= 14 frozen= 39 tunnels={'enemy_road': 63}
+  red-1   dist=  46.6 deck=  0 frozen=233 tunnels={'own_road': 9}
+  red-3   dist=  81.6 deck=  0 frozen=310 tunnels=-
+  red-4   dist= 186.9 deck=  0 frozen=153 tunnels={'own_near': 67, 'own_far': 58, 'enemy_near': 287, 'enemy_far': 277}
+  red-7   dist= 128.7 deck=  0 frozen= 29 tunnels=-
+
+== game52: winner=blue score={'red': 60.0, 'blue': 1645.0} err=0 shots={'red': 400, 'blue': 1888}
+  blue-1  dist= 155.7 deck=  0 frozen= 56 tunnels=-
+  blue-3  dist= 129.2 deck=  0 frozen=132 tunnels=-
+  blue-4  dist=  88.9 deck=  0 frozen=307 tunnels={'enemy_road': 13, 'own_near': 397, 'own_far': 203}
+  blue-7  dist= 314.3 deck= 56 frozen= 15 tunnels=-
+  red-1   dist=  69.7 deck=  0 frozen=159 tunnels={'own_road': 87}
+  red-3   dist=  22.4 deck=409 frozen=313 tunnels=-
+  red-4   dist=  46.7 deck=  3 frozen=311 tunnels={'own_near': 195, 'own_far': 116}
+  red-7   dist= 125.0 deck=  0 frozen= 31 tunnels=-
+
+== game53: winner=blue score={'red': 240.0, 'blue': 1280.0} err=0 shots={'red': 394, 'blue': 1864}
+  blue-1  dist= 151.5 deck=  0 frozen= 69 tunnels=-
+  blue-3  dist= 152.3 deck=  0 frozen=300 tunnels={'own_near': 16, 'own_far': 12}
+  blue-4  dist= 279.1 deck=  0 frozen= 89 tunnels={'enemy_road': 33, 'own_near': 232, 'own_far': 80}
+  blue-7  dist= 316.7 deck=  0 frozen= 18 tunnels={'enemy_road': 14}
+  red-1   dist=  69.2 deck=  0 frozen=131 tunnels={'own_road': 87}
+  red-3   dist=  46.5 deck=  0 frozen=256 tunnels=-
+  red-4   dist= 209.0 deck=  0 frozen= 63 tunnels={'own_road': 47, 'own_near': 32, 'own_far': 30, 'enemy_near': 211, 'enemy_far': 200}
+  red-7   dist= 122.9 deck=  0 frozen= 30 tunnels=-
+
+== game54: winner=blue score={'red': 20.0, 'blue': 1005.0} err=0 shots={'red': 384, 'blue': 1886}
+  blue-1  dist= 104.1 deck=  0 frozen=149 tunnels=-
+  blue-3  dist= 137.7 deck=  0 frozen=234 tunnels={'own_near': 6}
+  blue-4  dist= 149.2 deck=  0 frozen=218 tunnels={'enemy_road': 18, 'own_near': 393, 'own_far': 358}
+  blue-7  dist= 266.3 deck=  0 frozen= 85 tunnels={'enemy_road': 30, 'own_near': 36, 'own_far': 34}
+  red-1   dist=  40.9 deck=  0 frozen=291 tunnels=-
+  red-3   dist=  39.3 deck=  0 frozen=269 tunnels=-
+  red-4   dist=  59.2 deck=  0 frozen=163 tunnels={'own_near': 297, 'own_far': 173}
+  red-7   dist= 126.3 deck=  0 frozen= 33 tunnels=-
+
+== game55: winner=blue score={'red': 40.0, 'blue': 960.0} err=0 shots={'red': 404, 'blue': 1900}
+  blue-1  dist= 164.2 deck= 31 frozen= 48 tunnels=-
+  blue-3  dist= 119.8 deck=  0 frozen=136 tunnels=-
+  blue-4  dist=  57.7 deck=  0 frozen=309 tunnels={'enemy_road': 17, 'own_near': 390, 'own_far': 340}
+  blue-7  dist= 285.2 deck=  0 frozen= 60 tunnels={'enemy_road': 41}
+  red-1   dist=  63.4 deck=  0 frozen=172 tunnels={'own_road': 64}
+  red-3   dist= 191.4 deck= 22 frozen=  0 tunnels={'own_road': 41}
+  red-4   dist=  43.5 deck=  0 frozen=271 tunnels={'own_near': 394, 'own_far': 351}
+  red-7   dist= 139.6 deck=  0 frozen= 27 tunnels=-

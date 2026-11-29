@@ -1,0 +1,10 @@
+
+== game2: winner=blue score={'red': 210.0, 'blue': 1030.0} err=0 shots={'red': 332, 'blue': 1754}
+  blue-1  dist= 130.4 deck=  0 frozen=130 tunnels=-
+  blue-3  dist=  53.4 deck=353 frozen=319 tunnels={'enemy_road': 8}
+  blue-4  dist= 234.7 deck=  0 frozen=156 tunnels={'enemy_road': 26, 'own_near': 382, 'own_far': 380}
+  blue-7  dist= 279.8 deck=  0 frozen= 73 tunnels={'enemy_road': 36}
+  red-1   dist=  69.6 deck=  0 frozen=143 tunnels={'own_road': 87}
+  red-3   dist=  10.5 deck=402 frozen=379 tunnels=-
+  red-4   dist=   9.7 deck=347 frozen=360 tunnels=-
+  red-7   dist= 129.0 deck=  0 frozen= 28 tunnels=-

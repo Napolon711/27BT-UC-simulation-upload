@@ -1,0 +1,42 @@
+# 已标 region 和 zone 的点（zone 用名字写，枚举值见 types.hpp）
+# region: own_low / own_high / mid / enemy_low / enemy_high
+# zone:   home / patrol / outpost / hole / defend / harass / retake
+points:
+  - {id: P003, x: 16.63, y: 14.34, region: mid, zone: hole, phases: [outpost, post, late]}
+  - {id: P006, x: 16.45, y: 13.42, region: mid, zone: hole, phases: [outpost, post, late]}
+  - {id: P009, x: 5.37, y: 12.78, region: enemy_high, zone: harass, phases: [outpost, post, late]}
+  - {id: P011, x: 10.76, y: 12.63, region: enemy_low, zone: harass, phases: [outpost, post, late]}
+  - {id: P018, x: 6.70, y: 12.49, region: enemy_high, zone: harass, phases: [outpost, post, late]}
+  - {id: P027, x: 10.49, y: 11.45, region: enemy_low, zone: harass, phases: [outpost, post, late]}
+  - {id: P028, x: 13.27, y: 11.39, region: mid, zone: patrol, phases: [outpost, post, late]}
+  - {id: P030, x: 14.31, y: 11.33, region: mid, zone: retake, phases: [outpost, post, late]}
+  - {id: P034, x: 20.43, y: 11.00, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P040, x: 12.60, y: 10.55, region: mid, zone: patrol, phases: [outpost, post, late]}
+  - {id: P045, x: 15.40, y: 10.45, region: mid, zone: defend, phases: [outpost, post, late]}
+  - {id: P047, x: 19.61, y: 10.32, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P051, x: 16.22, y: 9.75, region: mid, zone: defend, phases: [outpost, post, late]}
+  - {id: P053, x: 19.06, y: 9.65, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P056, x: 22.69, y: 9.42, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P057, x: 23.98, y: 9.42, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P063, x: 26.18, y: 9.24, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P065, x: 20.04, y: 8.64, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P070, x: 11.09, y: 7.55, region: mid, zone: patrol, phases: [outpost, post, late]}
+  - {id: P075, x: 23.69, y: 6.95, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P086, x: 16.11, y: 5.50, region: mid, zone: retake, phases: [outpost, post, late]}
+  - {id: P087, x: 22.08, y: 5.46, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P091, x: 25.79, y: 5.23, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P095, x: 8.74, y: 5.01, region: enemy_low, zone: harass, phases: [outpost, post, late]}
+  - {id: P097, x: 20.43, y: 4.95, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P101, x: 11.01, y: 4.81, region: mid, zone: patrol, phases: [outpost, post, late]}
+  - {id: P103, x: 15.29, y: 4.80, region: mid, zone: defend, phases: [outpost, post, late]}
+  - {id: P107, x: 7.34, y: 4.11, region: enemy_low, zone: harass, phases: [outpost, post, late]}
+  - {id: P109, x: 12.31, y: 4.10, region: mid, zone: outpost, phases: [outpost, post, late]}
+  - {id: P110, x: 18.01, y: 4.09, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P114, x: 14.35, y: 3.85, region: mid, zone: outpost, phases: [outpost, post, late]}
+  - {id: P119, x: 21.76, y: 3.22, region: own_high, zone: defend, phases: [outpost, post, late]}
+  - {id: P121, x: 17.38, y: 3.17, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P128, x: 15.13, y: 2.93, region: mid, zone: defend, phases: [outpost, post, late]}
+  - {id: P136, x: 17.30, y: 2.14, region: own_low, zone: defend, phases: [outpost, post, late]}
+  - {id: P142, x: 20.57, y: 1.38, region: own_high, zone: defend, phases: [outpost, post, late]}
+  - {id: P143, x: 22.07, y: 1.26, region: own_high, zone: defend, phases: [outpost, post, late]}
+  - {id: P153, x: 10.20, y: 0.75, region: mid, zone: hole, phases: [outpost, post, late]}

@@ -1,0 +1,404 @@
+{
+ "school": "东北大学",
+ "data_year": "RMUC 2026 区域赛(东部)",
+ "target": "2027 rules/lineup",
+ "representative_game": 1780229118301,
+ "routes": {
+  "3": {
+   "source_role": "步兵3",
+   "note": "直接映射:2026 步兵3 -> 2027 步兵3",
+   "speed_mps": 1.35,
+   "stops": [
+    {
+     "x": 3.51,
+     "y": 6.73,
+     "dwell_s": 6,
+     "game_t_start": 1,
+     "game_t_end": 7
+    },
+    {
+     "x": 9.92,
+     "y": 3.54,
+     "dwell_s": 21,
+     "game_t_start": 11,
+     "game_t_end": 33
+    },
+    {
+     "x": 16.03,
+     "y": 4.58,
+     "dwell_s": 17,
+     "game_t_start": 42,
+     "game_t_end": 72
+    },
+    {
+     "x": 16.51,
+     "y": 6.98,
+     "dwell_s": 5,
+     "game_t_start": 77,
+     "game_t_end": 82
+    },
+    {
+     "x": 17.93,
+     "y": 14.17,
+     "dwell_s": 5,
+     "game_t_start": 89,
+     "game_t_end": 94
+    },
+    {
+     "x": 9.43,
+     "y": 11.16,
+     "dwell_s": 4,
+     "game_t_start": 113,
+     "game_t_end": 117
+    },
+    {
+     "x": 6.36,
+     "y": 8.98,
+     "dwell_s": 7,
+     "game_t_start": 120,
+     "game_t_end": 127
+    },
+    {
+     "x": 9.55,
+     "y": 0.84,
+     "dwell_s": 4,
+     "game_t_start": 135,
+     "game_t_end": 139
+    },
+    {
+     "x": 16.85,
+     "y": 5.59,
+     "dwell_s": 13,
+     "game_t_start": 144,
+     "game_t_end": 158
+    },
+    {
+     "x": 16.27,
+     "y": 12.07,
+     "dwell_s": 13,
+     "game_t_start": 161,
+     "game_t_end": 174
+    },
+    {
+     "x": 10.96,
+     "y": 4.74,
+     "dwell_s": 4,
+     "game_t_start": 179,
+     "game_t_end": 183
+    },
+    {
+     "x": 15.95,
+     "y": 11.67,
+     "dwell_s": 31,
+     "game_t_start": 192,
+     "game_t_end": 242
+    },
+    {
+     "x": 21.99,
+     "y": 9.23,
+     "dwell_s": 21,
+     "game_t_start": 247,
+     "game_t_end": 269
+    },
+    {
+     "x": 27.27,
+     "y": 8.49,
+     "dwell_s": 10,
+     "game_t_start": 276,
+     "game_t_end": 286
+    },
+    {
+     "x": 23.67,
+     "y": 8.46,
+     "dwell_s": 6,
+     "game_t_start": 290,
+     "game_t_end": 296
+    },
+    {
+     "x": 23.81,
+     "y": 12.85,
+     "dwell_s": 14,
+     "game_t_start": 305,
+     "game_t_end": 320
+    },
+    {
+     "x": 26.04,
+     "y": 9.64,
+     "dwell_s": 4,
+     "game_t_start": 328,
+     "game_t_end": 332
+    },
+    {
+     "x": 22.45,
+     "y": 12.35,
+     "dwell_s": 5,
+     "game_t_start": 343,
+     "game_t_end": 348
+    },
+    {
+     "x": 22.13,
+     "y": 9.72,
+     "dwell_s": 7,
+     "game_t_start": 364,
+     "game_t_end": 371
+    },
+    {
+     "x": 16.01,
+     "y": 11.73,
+     "dwell_s": 16,
+     "game_t_start": 383,
+     "game_t_end": 399
+    },
+    {
+     "x": 20.52,
+     "y": 10.79,
+     "dwell_s": 4,
+     "game_t_start": 412,
+     "game_t_end": 416
+    }
+   ]
+  },
+  "4": {
+   "source_role": "步兵4",
+   "note": "直接映射:2026 步兵4 -> 2027 步兵4",
+   "speed_mps": 1.31,
+   "stops": [
+    {
+     "x": 6.75,
+     "y": 11.75,
+     "dwell_s": 6,
+     "game_t_start": 7,
+     "game_t_end": 13
+    },
+    {
+     "x": 8.51,
+     "y": 11.33,
+     "dwell_s": 7,
+     "game_t_start": 16,
+     "game_t_end": 23
+    },
+    {
+     "x": 9.16,
+     "y": 4.03,
+     "dwell_s": 6,
+     "game_t_start": 31,
+     "game_t_end": 37
+    },
+    {
+     "x": 11.76,
+     "y": 6.28,
+     "dwell_s": 9,
+     "game_t_start": 44,
+     "game_t_end": 53
+    },
+    {
+     "x": 20.0,
+     "y": 8.9,
+     "dwell_s": 12,
+     "game_t_start": 66,
+     "game_t_end": 78
+    },
+    {
+     "x": 16.07,
+     "y": 4.3,
+     "dwell_s": 5,
+     "game_t_start": 110,
+     "game_t_end": 115
+    },
+    {
+     "x": 8.84,
+     "y": 0.81,
+     "dwell_s": 4,
+     "game_t_start": 119,
+     "game_t_end": 123
+    },
+    {
+     "x": 16.66,
+     "y": 0.29,
+     "dwell_s": 4,
+     "game_t_start": 133,
+     "game_t_end": 137
+    },
+    {
+     "x": 24.63,
+     "y": 2.08,
+     "dwell_s": 14,
+     "game_t_start": 144,
+     "game_t_end": 161
+    },
+    {
+     "x": 22.82,
+     "y": 1.94,
+     "dwell_s": 4,
+     "game_t_start": 162,
+     "game_t_end": 166
+    },
+    {
+     "x": 13.17,
+     "y": 8.05,
+     "dwell_s": 10,
+     "game_t_start": 187,
+     "game_t_end": 197
+    },
+    {
+     "x": 9.09,
+     "y": 0.36,
+     "dwell_s": 12,
+     "game_t_start": 230,
+     "game_t_end": 243
+    },
+    {
+     "x": 21.33,
+     "y": 7.68,
+     "dwell_s": 10,
+     "game_t_start": 253,
+     "game_t_end": 263
+    },
+    {
+     "x": 27.01,
+     "y": 6.55,
+     "dwell_s": 48,
+     "game_t_start": 266,
+     "game_t_end": 386
+    }
+   ]
+  },
+  "7": {
+   "source_role": "哨兵",
+   "note": "直接映射:2026 哨兵 -> 2027 哨兵;路线来源局 1780229118301(哨兵正常巡逻;代表局哨兵故障,用户更正)",
+   "speed_mps": 0.64,
+   "stops": [
+    {
+     "x": 9.21,
+     "y": 11.59,
+     "dwell_s": 4,
+     "game_t_start": null,
+     "game_t_end": null
+    },
+    {
+     "x": 4.91,
+     "y": 8.6,
+     "dwell_s": 4,
+     "game_t_start": null,
+     "game_t_end": null
+    },
+    {
+     "x": 2.63,
+     "y": 1.02,
+     "dwell_s": 4,
+     "game_t_start": null,
+     "game_t_end": null
+    },
+    {
+     "x": 3.72,
+     "y": 8.15,
+     "dwell_s": 4,
+     "game_t_start": null,
+     "game_t_end": null
+    },
+    {
+     "x": 3.67,
+     "y": 7.83,
+     "dwell_s": 4,
+     "game_t_start": null,
+     "game_t_end": null
+    }
+   ]
+  },
+  "1": {
+   "source_role": "工程",
+   "note": "跨年类比:2026 工程 -> 2027 重装(装配任务/慢速/上装配区性质相似)",
+   "speed_mps": 0.74,
+   "stops": [
+    {
+     "x": 2.02,
+     "y": 2.48,
+     "dwell_s": 14,
+     "game_t_start": 7,
+     "game_t_end": 21
+    },
+    {
+     "x": 11.7,
+     "y": 12.99,
+     "dwell_s": 19,
+     "game_t_start": 28,
+     "game_t_end": 47
+    },
+    {
+     "x": 19.24,
+     "y": 9.54,
+     "dwell_s": 15,
+     "game_t_start": 63,
+     "game_t_end": 79
+    },
+    {
+     "x": 26.43,
+     "y": 5.91,
+     "dwell_s": 7,
+     "game_t_start": 85,
+     "game_t_end": 92
+    },
+    {
+     "x": 10.15,
+     "y": 12.69,
+     "dwell_s": 5,
+     "game_t_start": 109,
+     "game_t_end": 114
+    },
+    {
+     "x": 17.02,
+     "y": 5.81,
+     "dwell_s": 4,
+     "game_t_start": 133,
+     "game_t_end": 137
+    },
+    {
+     "x": 20.31,
+     "y": 11.92,
+     "dwell_s": 6,
+     "game_t_start": 146,
+     "game_t_end": 152
+    },
+    {
+     "x": 2.84,
+     "y": 1.46,
+     "dwell_s": 5,
+     "game_t_start": 176,
+     "game_t_end": 181
+    },
+    {
+     "x": 10.89,
+     "y": 0.15,
+     "dwell_s": 5,
+     "game_t_start": 196,
+     "game_t_end": 201
+    },
+    {
+     "x": 7.42,
+     "y": 4.42,
+     "dwell_s": 8,
+     "game_t_start": 209,
+     "game_t_end": 217
+    },
+    {
+     "x": 3.93,
+     "y": 5.07,
+     "dwell_s": 200,
+     "game_t_start": 219,
+     "game_t_end": 419
+    }
+   ]
+  }
+ },
+ "executor": "terrain_executor.py (tunnels/steps/rough/separation, strategy-agnostic)",
+ "excluded": {
+  "6": "2027 空中系统无 2026 数据基础,不导出行为",
+  "hero_2026": "2026 英雄为历史角色,不映射",
+  "aerial_2026": "2026 大无人机为历史角色,不映射"
+ },
+ "boundaries": [
+  "坐标为 2026 官方系目标点在 2027 地图上的近似",
+  "射击层为通用自瞄,非数据导出",
+  "命中率不作为导出判据"
+ ]
+}

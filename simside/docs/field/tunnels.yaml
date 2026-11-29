@@ -1,0 +1,44 @@
+# 由 src/sentry_decide/config/decision.yaml 镜像生成（改名字/坐标请改那边）
+tunnels:
+  - name: own_road_tunnel
+    corners: [[18.18, 11.5], [19.18, 11.5], [19.18, 14.0], [18.18, 14.0]]
+    center:  [18.68, 12.85]
+    align:
+      - {p: [18.68, 11.5], region: own_low}
+      - {p: [18.68, 14.0], region: mid}
+    pass_width_m: 0.8
+  - name: enemy_near_tunnel
+    corners: [[11.5, 13.08], [15.5, 13.08], [15.5, 13.84], [11.5, 13.84]]
+    center:  [12.63, 13.46]
+    align:
+      - {p: [15.5, 13.46], region: mid}
+      - {p: [11.5, 13.46], region: enemy_low}
+    pass_width_m: 0.8
+  - name: enemy_far_tunnel
+    corners: [[12.5, 13.94], [15.5, 13.94], [15.5, 14.94], [12.5, 14.94]]
+    center:  [13.98, 14.44]
+    align:
+      - {p: [15.5, 14.44], region: mid}
+      - {p: [12.5, 14.44], region: enemy_high}
+    pass_width_m: 0.8
+  - name: enemy_road_tunnel
+    corners: [[8.82, 1.0], [9.82, 1.0], [9.82, 3.5], [8.82, 3.5]]
+    center:  [9.32, 2.15]
+    align:
+      - {p: [9.32, 3.5], region: enemy_low}
+      - {p: [9.32, 1.0], region: mid}
+    pass_width_m: 0.8
+  - name: own_near_tunnel
+    corners: [[12.5, 1.16], [16.5, 1.16], [16.5, 1.92], [12.5, 1.92]]
+    center:  [15.37, 1.54]
+    align:
+      - {p: [12.5, 1.54], region: mid}
+      - {p: [16.5, 1.54], region: own_low}
+    pass_width_m: 0.8
+  - name: own_far_tunnel
+    corners: [[12.5, 0.06], [15.5, 0.06], [15.5, 1.06], [12.5, 1.06]]
+    center:  [14.02, 0.56]
+    align:
+      - {p: [12.5, 0.56], region: mid}
+      - {p: [15.5, 0.56], region: own_high}
+    pass_width_m: 0.8

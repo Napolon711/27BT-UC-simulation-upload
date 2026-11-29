@@ -1,0 +1,20 @@
+# Match, replay, and evaluation outputs
+**/runs/
+**/replays/
+**/tmp_exports/
+**/log/
+**/cache/
+**/.arena_data/
+
+# Local build and runtime state
+**/node_modules/
+**/target/
+**/dist/
+**/.pytest_cache/
+**/__pycache__/
+**/gauntlet.json
+**/match_result.json
+**/control_trace.jsonl
+*.py[cod]
+*.replay
+*.sqlite3
