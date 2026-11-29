@@ -6,7 +6,7 @@ Calibration scale is deliberately fixed to 1 for this diagnostic harness.
 import math
 import sys
 from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from navigation_constraints import bumps_clearance, sentry_routing_map
 from nav_plan import remaining_route
 FIELD_W, FIELD_H = 28., 15.

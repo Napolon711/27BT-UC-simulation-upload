@@ -19,16 +19,16 @@ Run the focused regression tests:
 
 ```sh
 uv run --project arena1_sim python -m unittest discover \
-  -s simside/tests -p 'test_terrain_executor_acceptance.py'
-uv run --project arena1_sim python infantry-rl/tools/test_tdt_strategy.py
+  -s terrain_sim/tests -p 'test_terrain_executor_acceptance.py'
+uv run --project arena1_sim python strategy_sim/tools/test_tdt_strategy.py
 ```
 
 Run the physical terrain gauntlet or a 420-second TDT mirror match:
 
 ```sh
-uv run --project arena1_sim python simside/tools/strategy_validation/terrain_gauntlet.py
-uv run --project arena1_sim python infantry-rl/tools/run_tdt_match.py \
-  --out infantry-rl/runs/tdt/local --seed 13
+uv run --project arena1_sim python terrain_sim/tools/terrain_gauntlet.py
+uv run --project arena1_sim python strategy_sim/tools/run_tdt_match.py \
+  --out strategy_sim/runs/tdt/local --seed 13
 ```
 
 The TDT driver accepts `--probe-low-health` to begin red and blue infantry 3
@@ -41,11 +41,18 @@ training dataset.
 
 ## Layout
 
-- `arena1_sim/`: Arena-1 source snapshot plus the isolated local physics patch.
-- `simside/`: terrain executor, tunnel/stair gauntlet, validation tests, and
-  simulation-side documentation.
-- `infantry-rl/`: TDT 2027 strategy, route data, match driver, team exports, and
-  evaluation tools.
+Functional zones (each directory is an independent module; scripts locate the
+engine and each other only through `simulation_paths.py`):
+
+- `arena1_sim/`: Arena-1 engine snapshot plus the isolated local physics patch.
+- `decision_sim/`: decision-integration simulation — the simulation side that
+  lets an external decision stack drive the own sentry (lower-machine stand-in,
+  ROS/PTY bridges, interface recording, six-tunnel acceptance, field
+  calibration). Most entries here additionally need a local decision checkout.
+- `strategy_sim/`: exported team strategies controlling the other robots —
+  TDT 2027 strategy, team exports, match drivers, replay comparison, reports.
+- `terrain_sim/`: shared terrain physics capability layer — the locomotion
+  executor and the step/ramp/tunnel gauntlet; used by both zones above.
 - `simulation_paths.py`: shared repository-relative paths; `ARENA_ROOT` can
   override the bundled engine directory.
 - `HANDOFF_SIMULATION.md`: current status and known open validation items.
@@ -56,15 +63,16 @@ included local patch are recorded in `arena1_sim/UPSTREAM.md`.
 
 ## Optional Integrations
 
-The ROS interface simulator, field calibration tools, and `tools/export_team.sh`
-also use a separate production decision checkout or the RMUC-OfflineRL dataset.
-Those external sources are not included. Set `DECISION_ROOT` and any dataset
-paths explicitly before using those tools; the core TDT match and terrain
-validation do not require them.
+The `decision_sim/` module (ROS interface simulator, executor probe, field
+calibration) and `strategy_sim/tools/export_team.sh` also use a separate
+production decision checkout or the RMUC-OfflineRL dataset. Those external
+sources are not included. Set `DECISION_ROOT`, `DECISION_INSTALL`, and any
+dataset paths explicitly before using those tools; the core TDT match and
+terrain validation do not require them.
 
 Generated matches, replays, caches, logs, Rust build output, and local Arena
-databases are excluded. Do not treat the older `infantry-rl/STATUS.md` and
-`infantry-rl/HANDOFF.md` as current acceptance evidence; use the root handoff.
+databases are excluded. Do not treat the older `strategy_sim/STATUS.md` and
+`strategy_sim/HANDOFF.md` as current acceptance evidence; use the root handoff.
 
 No GitHub push has been made. The included Arena upstream license and strategy
 data terms still apply; review redistribution rights before publishing the

@@ -6,10 +6,10 @@ from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-from simulation_paths import ARENA_ROOT, INFANTRY_ROOT, SIMSIDE_ROOT
+from simulation_paths import ARENA_ROOT, STRATEGY_ROOT, TERRAIN_ROOT
 
-sys.path.insert(0, str(SIMSIDE_ROOT / "tools" / "strategy_validation"))
-sys.path.insert(0, str(INFANTRY_ROOT / "tools"))
+sys.path.insert(0, str(TERRAIN_ROOT / "tools"))
+sys.path.insert(0, str(STRATEGY_ROOT / "tools"))
 sys.path.insert(0, str(ARENA_ROOT))
 
 from rmuc_arena.env import ArenaEnv

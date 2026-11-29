@@ -1,7 +1,7 @@
 """Deterministic engine-level lock repro: drive robots INTO the measured lock
 sites along the same approach the matches used, then report displacement.
 
-Usage: uv run --project arena1_sim python infantry-rl/tools/lock_repro.py
+Usage: uv run --project arena1_sim python strategy_sim/tools/lock_repro.py
 """
 import math
 import os
@@ -11,10 +11,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 BUNDLE_ROOT = HERE.parents[1]
 sys.path.insert(0, str(BUNDLE_ROOT))
-from simulation_paths import ARENA_ROOT, SIMSIDE_ROOT  # noqa: E402
+from simulation_paths import ARENA_ROOT, TERRAIN_ROOT  # noqa: E402
 
 sys.path.insert(0, str(ARENA_ROOT))
-sys.path.insert(0, str(SIMSIDE_ROOT / 'tools' / 'strategy_validation'))
+sys.path.insert(0, str(TERRAIN_ROOT / 'tools'))
 from rmuc_arena.engine import Match  # noqa: E402
 from terrain_executor import to_official  # noqa: E402
 

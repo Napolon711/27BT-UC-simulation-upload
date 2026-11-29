@@ -19,11 +19,11 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 BUNDLE_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(BUNDLE_ROOT))
-from simulation_paths import ARENA_ROOT, SIMSIDE_ROOT  # noqa: E402
+from simulation_paths import ARENA_ROOT, TERRAIN_ROOT  # noqa: E402
 
-SIMSIDE = SIMSIDE_ROOT / 'tools' / 'strategy_validation'
+TERRAIN_TOOLS = TERRAIN_ROOT / 'tools'
 sys.path.insert(0, str(ARENA_ROOT))
-sys.path.insert(0, str(SIMSIDE))
+sys.path.insert(0, str(TERRAIN_TOOLS))
 
 from rmuc_arena.env import ArenaEnv  # noqa: E402
 from terrain_executor import (TerrainLocomotor, to_official,  # noqa: E402
@@ -92,7 +92,7 @@ def terrain_route(pos, goal):
     points (config/geometry/tunnels.yaml).  When the direct path straddles a
     tunnel but the robot sits outside the executor's bore-detection window,
     route via the near align point first; when a deck crossing starts outside
-    the stair funnel band, route via the near lane entry (the simside track
+    the stair funnel band, route via the near lane entry (the simulation-side track
     measured north approaches as unworkable).  Inside the windows the
     executor's own legs take over unchanged."""
     for _, a, b in TUNNELS:

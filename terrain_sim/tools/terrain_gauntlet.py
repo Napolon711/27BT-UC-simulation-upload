@@ -16,7 +16,7 @@ import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-BUNDLE_ROOT = Path(__file__).resolve().parents[3]
+BUNDLE_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(BUNDLE_ROOT))
 from simulation_paths import ARENA_ROOT  # noqa: E402
 

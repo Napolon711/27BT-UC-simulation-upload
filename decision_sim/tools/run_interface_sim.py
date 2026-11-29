@@ -131,7 +131,7 @@ def main():
         stream.close()
         for log in logs:log.close()
         node.destroy_node();rclpy.shutdown()
-    # Replay-aligned decision trace, read by simside decision viewer / training collectors.
+    # Replay-aligned decision trace, read by decision_sim viewer / training collectors.
     decisions=[json.loads(line) for line in (out/'decisions.jsonl').read_text().splitlines() if line.strip()]
     (out/'decision_trace.json').write_text(json.dumps({'team':args.team,'schema':json.loads((DECISION/'src/sentry_decide/config/observation_schema.json').read_text())['schema_hash'],
         'coordinate_frame':'referee_field','navigation_frame':'spawn-relative-v1',

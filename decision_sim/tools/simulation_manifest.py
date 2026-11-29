@@ -7,7 +7,7 @@ import sys
 
 
 def manifest():
-    simside = Path(__file__).resolve().parents[1]
+    module_root = Path(__file__).resolve().parents[1]
     bundle_root = Path(__file__).resolve().parents[2]
     sys_path_root = str(bundle_root)
     if sys_path_root not in sys.path:
@@ -15,7 +15,7 @@ def manifest():
     from simulation_paths import ARENA_ROOT
     arena = ARENA_ROOT
     decision = Path(os.environ.get('DECISION_ROOT', bundle_root/'external-decision')).resolve()
-    files = list((simside/'tools').glob('*.py'))
+    files = list((module_root/'tools').glob('*.py'))
     files += list((decision/'src/sentry_decide/include/sentry_decide').glob('*.hpp'))
     files += [arena/p for p in ('config/rules.json', 'simulation/target/release/rmuc-sim',
                                'simulation/src/physics.rs', 'rmuc_arena/engine.py', 'rmuc_arena/sdk.py')]

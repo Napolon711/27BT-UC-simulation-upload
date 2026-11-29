@@ -9,21 +9,21 @@ resuming its saved route. Keep decision code outside this repository.
 
 ## Implemented
 
-- `simside/tools/strategy_validation/terrain_executor.py` has distinct
+- `terrain_sim/tools/terrain_executor.py` has distinct
   transactions for central-highland descent and the side stairs shown in the
   user's image. Central and high-point descent use physical movement, not the
   development placement operation.
-- `simside/tools/strategy_validation/terrain_gauntlet.py` covers twelve tunnel
+- `terrain_sim/tools/terrain_gauntlet.py` covers twelve tunnel
   directions, central highland ascent/descent, red/blue side-stair ascent and
   descent, both road steps, heavy road travel, and a sentry waypoint. Downhill
   cases now set their approach heading explicitly.
-- `infantry-rl/tdt2027/strategy.py` carries the exported source timing and dwell
+- `strategy_sim/tdt2027/strategy.py` carries the exported source timing and dwell
   durations, branches to the own supply at 35% HP, waits until 90% HP, and
   resumes the saved waypoint. Infantry do not wrap to the opening route; the
   sentry patrol repeats.
 - The strategy exporter emits route schedules. Its postprocessor preserves
   dwell values unless an explicit experimental cap is supplied.
-- `infantry-rl/tools/run_tdt_match.py --probe-low-health` is available to create
+- `strategy_sim/tools/run_tdt_match.py --probe-low-health` is available to create
   a low-health starting probe and record each robot's policy mode and HP.
 
 ## Engine Snapshot
@@ -73,6 +73,6 @@ The ROS bridge/interface tools and the batch team exporter are retained as
 optional historical integrations. They require a separate decision checkout,
 official dataset, or RMUC-OfflineRL checkout and are not needed for the core
 TDT/terrain workflow. The large historical `runs/`, cache, replay, and
-`tmp_exports/` directories were omitted. `infantry-rl/HANDOFF.md`, `PLAN.md`,
+`tmp_exports/` directories were omitted. `strategy_sim/HANDOFF.md`, `PLAN.md`,
 and `STATUS.md` contain older, sometimes superseded claims; this file is the
 current handoff.

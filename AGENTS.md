@@ -6,7 +6,7 @@
 - Treat old reports and handoffs as unverified history. Read
   `HANDOFF_SIMULATION.md`, then reproduce the relevant tests or simulation.
 - For the wheel-legged stairs and tunnel work, use `arena1_sim/` and
-  `simside/tools/strategy_validation/terrain_executor.py`. Keep physics,
+  `terrain_sim/tools/terrain_executor.py`. Keep physics,
   terrain traversal, and strategy behavior as separate checks.
 - Start with the quick commands in `README.md`. A complete TDT match uses a
   420-second episode and can take several minutes of wall time.

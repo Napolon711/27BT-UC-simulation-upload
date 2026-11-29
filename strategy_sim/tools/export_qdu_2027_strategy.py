@@ -1,6 +1,6 @@
 """Export a 2027-rules strategy for one school from the RMUC 2026 dataset.
 
-Implements 27BT-UC-simside/docs/strategy_export_2027_from_2026_design.md.
+Implements strategy_sim/docs/strategy_export_2027_from_2026_design.md (this bundle).
 Separation of concerns (user direction 2026-11-26): the artifact carries only
 routes + speeds + generic auto-aim; ALL terrain locomotion (tunnel folding,
 stair climbing, rough avoidance, separation, recovery) is delegated to the

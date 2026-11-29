@@ -1,12 +1,12 @@
 #!/bin/bash
 # Batch-export national-level team strategies from the official 2026 dataset.
 # Per school: pick the highest-movement WON game as representative, generate
-# the replay json, run the simside exporter, then postprocess for liveliness.
+# the replay json, run the strategy exporter, then postprocess for liveliness.
 # Usage: bash tools/export_team.sh [N_SCHOOLS=14]
 set -euo pipefail
 BUNDLE_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-W="$BUNDLE_ROOT/infantry-rl"
-SIMSIDE="$BUNDLE_ROOT/simside"
+W="$BUNDLE_ROOT/strategy_sim"
+SIMSIDE="$BUNDLE_ROOT/strategy_sim"
 ORL="${ORL_ROOT:-$BUNDLE_ROOT/external/RMUC-OfflineRL}"
 DB="${RMUC_DATASET_DB:-$ORL/dataset/rmuc_2026_region_dataset.sqlite}"
 ORL_PYTHON="${ORL_PYTHON:-$ORL/.venv-train/bin/python}"
@@ -66,7 +66,7 @@ EOF
       --db "$DB" --school "$school" \
       --out "$W/tmp_exports/${school}" --replay-game "$gid" > /dev/null 2>&1 || { echo "   轨迹导出失败"; continue; }
   cd "$SIMSIDE"
-  "$ORL_PYTHON" tools/strategy_validation/export_qdu_2027_strategy.py \
+  "$ORL_PYTHON" tools/export_qdu_2027_strategy.py \
       --db "$DB" --replay "$W/tmp_exports/${school}/replay_${gid}.json" --school "$school" \
       --sentry-game "$gid" --out "$W/teams/${school}" > /dev/null 2>&1 || { echo "   策略导出失败"; continue; }
   python3 "$W/tools/postprocess_export.py" "$W/teams/${school}/strategy.py" > /dev/null

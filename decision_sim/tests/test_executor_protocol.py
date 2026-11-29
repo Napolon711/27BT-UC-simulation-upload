@@ -6,7 +6,7 @@ import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT/'tools/executor_sim'))
+sys.path.insert(0, str(ROOT/'executor_sim'))
 import protocol
 from lower_machine import LowerMachine, official_outpost_control
 from adapter import OwnMap

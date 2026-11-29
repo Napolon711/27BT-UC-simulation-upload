@@ -22,12 +22,13 @@ from collections import Counter
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-BUNDLE_ROOT = Path(__file__).resolve().parents[3]
+BUNDLE_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(BUNDLE_ROOT))
-from simulation_paths import ARENA_ROOT  # noqa: E402
+from simulation_paths import ARENA_ROOT, TERRAIN_ROOT  # noqa: E402
 
 sys.path.insert(0, str(ARENA_ROOT))
 sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(TERRAIN_ROOT / "tools"))
 from rmuc_arena.env import ArenaEnv  # noqa: E402
 from rmuc_arena.runner import Policy  # noqa: E402
 from rmuc_arena.submissions import load_submission  # noqa: E402

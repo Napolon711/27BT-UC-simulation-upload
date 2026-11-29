@@ -184,8 +184,8 @@ def main():
         args.arena_root/'simulation/src/lib.rs', args.arena_root/'simulation/src/physics.rs',
         args.arena_root/'simulation/src/training_scenario.rs',
         args.arena_root/'rmuc_arena/engine.py', args.arena_root/'rmuc_arena/sdk.py',
-        Path(__file__).resolve().parents[1]/'nav_plan.py',
-        Path(__file__).resolve().parents[1]/'navigation_constraints.py']
+        Path(__file__).resolve().parents[1]/'tools'/'nav_plan.py',
+        Path(__file__).resolve().parents[1]/'tools'/'navigation_constraints.py']
     if args.scenario: sources.append(args.scenario)
     if args.operator_plan: sources.append(args.operator_plan)
     sources += list((args.production_root/'src/sentry_decide/src').glob('*executor*.cpp'))

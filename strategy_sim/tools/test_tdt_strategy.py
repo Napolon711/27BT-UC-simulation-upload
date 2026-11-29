@@ -7,10 +7,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-from simulation_paths import ARENA_ROOT
+from simulation_paths import ARENA_ROOT, STRATEGY_ROOT
 
 sys.path.insert(0, str(ARENA_ROOT))
-spec = importlib.util.spec_from_file_location("tdt_strategy", ROOT / "tdt2027" / "strategy.py")
+spec = importlib.util.spec_from_file_location("tdt_strategy", STRATEGY_ROOT / "tdt2027" / "strategy.py")
 strategy = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(strategy)
 

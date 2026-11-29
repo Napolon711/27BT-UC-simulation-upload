@@ -25,11 +25,11 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 BUNDLE_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(BUNDLE_ROOT))
-from simulation_paths import ARENA_ROOT, SIMSIDE_ROOT  # noqa: E402
+from simulation_paths import ARENA_ROOT, TERRAIN_ROOT  # noqa: E402
 
-SIMSIDE = SIMSIDE_ROOT / 'tools' / 'strategy_validation'
+TERRAIN_TOOLS = TERRAIN_ROOT / 'tools'
 sys.path.insert(0, str(ARENA_ROOT))
-sys.path.insert(0, str(SIMSIDE))
+sys.path.insert(0, str(TERRAIN_TOOLS))
 
 from rmuc_arena.env import ArenaEnv  # noqa: E402
 from rmuc_arena.sdk import aim_at, aim_pitch  # noqa: E402
