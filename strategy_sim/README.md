@@ -33,5 +33,5 @@ uv run --project ../arena1_sim python tools/run_tdt_match.py \
 
 ## 外部仓库禁令
 
-- `Jiu-xiao/rmsim` 一律**只读**：严禁修改该仓库任何代码，严禁向其提交/推送任何内容，严禁把它的代码、场地或资产复制进本仓库。
+- `Jiu-xiao/rmsim` **仓库本身只读**：严禁修改该仓库任何代码，严禁向其提交/推送任何内容。本机 clone 经所有者授权可拉取、使用、修改，但必须保持私有、不得公开；其代码、场地、资产严禁复制进本仓库或任何公开仓库。
 - `QDU-Robomaster/bsp-webots-autoaim` 上游同样禁止修改与推送；适配代码只放本仓库。

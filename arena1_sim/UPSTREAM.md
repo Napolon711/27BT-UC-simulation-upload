@@ -17,7 +17,8 @@ Only the 2773 design/rules, wheel-legged physics, and their Rust tests were
 copied from that patch. Unrelated frontend changes and the developer placement
 API were left out.
 
-External read-only rule: `Jiu-xiao/rmsim` is strictly read-only (never
-modify, never commit or push anything to it, never copy its code/fields/assets
-into this bundle). Upstream `QDU-Robomaster/bsp-webots-autoaim` is likewise
-never modified or pushed to.
+External repository rule: the upstream `Jiu-xiao/rmsim` repository is
+read-only (never modify it, never commit or push anything to it). Local
+clones may be used and modified (owner-authorized, 2026-11-29) but must stay
+private; never copy its code, fields, or assets into this bundle. Upstream
+`QDU-Robomaster/bsp-webots-autoaim` is likewise never modified or pushed to.
