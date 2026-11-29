@@ -66,9 +66,11 @@ included local patch are recorded in `arena1_sim/UPSTREAM.md`.
 - `Jiu-xiao/rmsim` (private, RoboMaster 2027 full simulator): the upstream
   repository is **read-only** — never modify it, never commit, push, or
   submit anything to it. Local clones may be used and modified
-  (owner-authorized, 2026-11-29), but everything derived from rmsim must stay
-  private: never publish it, and never copy its code, fields, assets, or rule
-  files into this repository (GPL-2.0 / CC BY-NC-SA / private models).
+  (owner-authorized, 2026-11-29), but nothing derived from rmsim may enter
+  ANY of our repositories — public or private, this bundle included. All
+  rmsim-side changes live only inside the local clone; never publish them,
+  and never copy its code, fields, assets, or rule files anywhere else
+  (GPL-2.0 / CC BY-NC-SA / private models).
 - `QDU-Robomaster/bsp-webots-autoaim` (Apache-2.0): the upstream repository is
   never modified or pushed to; adaptations live in this bundle on top of local
   clones.

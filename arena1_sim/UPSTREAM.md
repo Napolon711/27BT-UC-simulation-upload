@@ -19,6 +19,7 @@ API were left out.
 
 External repository rule: the upstream `Jiu-xiao/rmsim` repository is
 read-only (never modify it, never commit or push anything to it). Local
-clones may be used and modified (owner-authorized, 2026-11-29) but must stay
-private; never copy its code, fields, or assets into this bundle. Upstream
+clones may be used and modified (owner-authorized, 2026-11-29), but nothing
+derived from rmsim may enter any of our repositories, private ones included;
+changes live only inside the local clone. Upstream
 `QDU-Robomaster/bsp-webots-autoaim` is likewise never modified or pushed to.

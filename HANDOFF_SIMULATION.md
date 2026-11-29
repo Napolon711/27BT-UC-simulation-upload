@@ -69,7 +69,7 @@ verify both HP recovery and route resumption in the recorded trace.
 
 ## Scope Notes
 
-- `Jiu-xiao/rmsim`（外部私有仿真仓库）**仓库本身只读**：严禁修改该仓库的任何代码，严禁向其提交、推送任何内容。本机 clone 经仓库所有者授权（2026-11-29）可以拉取、使用和修改，但一切衍生成果必须保持私有、不得公开；其 GPL-2.0 导航代码、CC BY-NC-SA 场地数据与私有车型资产严禁复制进本仓库或任何公开仓库。
+- `Jiu-xiao/rmsim`（外部私有仿真仓库）**仓库本身只读**：严禁修改该仓库的任何代码，严禁向其提交、推送任何内容。本机 clone 经仓库所有者授权（2026-11-29）可以拉取、使用和修改，但 rmsim 的一切衍生成果**不进我们的任何仓库（私有的也不行）**：改动只保留在它的本机 clone 里，不得公开；其 GPL-2.0 导航代码、CC BY-NC-SA 场地数据与私有车型资产严禁复制到任何地方。
 
 The ROS bridge/interface tools and the batch team exporter are retained as
 optional historical integrations. They require a separate decision checkout,

@@ -5,12 +5,12 @@
   fetch or copy it into this repository.
 - **External repository `Jiu-xiao/rmsim` is READ-ONLY.** Never modify the
   repository itself, and never commit, push, or submit anything to it. Local
-  clones MAY be used and modified (owner-authorized, 2026-11-29), provided
-  everything derived from rmsim stays private: never publish it, and never
-  copy its code, field meshes/data packages, rule files, or assets
-  (GPL-2.0 / CC BY-NC-SA / private models) into this bundle or any public
-  repository. rmsim-side adapters live in the private local clone, not in
-  this bundle.
+  clones MAY be used and modified (owner-authorized, 2026-11-29), but nothing
+  derived from rmsim may enter ANY of our repositories, public or private —
+  this bundle, the decision workspace, and training workspaces included. All
+  rmsim-side changes and adapters live ONLY inside the local clone; never
+  publish them, and never copy its code, field meshes/data packages, rule
+  files, or assets (GPL-2.0 / CC BY-NC-SA / private models) anywhere else.
 - The upstream `QDU-Robomaster/bsp-webots-autoaim` repository likewise stays
   untouched: never modify or push to the upstream; local clones may be adapted,
   with all adaptation code kept in this bundle.
