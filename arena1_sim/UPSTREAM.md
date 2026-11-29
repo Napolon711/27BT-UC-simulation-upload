@@ -16,3 +16,8 @@ a separate local worktree and was not pushed to the upstream Arena repository.
 Only the 2773 design/rules, wheel-legged physics, and their Rust tests were
 copied from that patch. Unrelated frontend changes and the developer placement
 API were left out.
+
+External read-only rule: `Jiu-xiao/rmsim` is strictly read-only (never
+modify, never commit or push anything to it, never copy its code/fields/assets
+into this bundle). Upstream `QDU-Robomaster/bsp-webots-autoaim` is likewise
+never modified or pushed to.

@@ -38,3 +38,8 @@ ROS / PTY 接口驱动自己的哨兵，并记录接口证据。引擎、地形�
 - 场地/坐标细节的旧结论与绝对路径记录见 `docs/HISTORY_interface_workspace.md`、
   `docs/field/README.md` 与 `executor_sim/README.md`，仅作历史追溯，不是
   当前验收。
+
+## 外部仓库禁令
+
+- `Jiu-xiao/rmsim` 一律**只读**：严禁修改该仓库任何代码，严禁向其提交/推送任何内容，严禁把它的代码、场地或资产复制进本仓库。
+- `QDU-Robomaster/bsp-webots-autoaim` 上游同样禁止修改与推送；适配代码只放本仓库。

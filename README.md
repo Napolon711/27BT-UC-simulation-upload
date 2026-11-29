@@ -61,6 +61,18 @@ The root repository is the unit to clone. The `arena1_sim/` folder is not a Git
 submodule and retains no upstream `.git` directory. Its upstream base and
 included local patch are recorded in `arena1_sim/UPSTREAM.md`.
 
+## External Read-Only Simulation Repositories
+
+- `Jiu-xiao/rmsim` (private, RoboMaster 2027 full simulator): **STRICTLY
+  READ-ONLY.** It is forbidden to modify any code in that repository, and it
+  is forbidden to commit, push, or submit anything to it. Use it by read-only
+  cloning only. Its license boundaries (GPL-2.0-derived navigation code,
+  CC BY-NC-SA field data, private vehicle models) also forbid copying any of
+  its code, fields, assets, or rule files into this repository.
+- `QDU-Robomaster/bsp-webots-autoaim` (Apache-2.0): the upstream repository is
+  never modified or pushed to; adaptations live in this bundle on top of local
+  clones.
+
 ## Optional Integrations
 
 The `decision_sim/` module (ROS interface simulator, executor probe, field

@@ -22,3 +22,8 @@ uv run --project ../arena1_sim python -m unittest discover \
   -s tests -p 'test_terrain_executor_acceptance.py'
 uv run --project ../arena1_sim python tools/terrain_gauntlet.py
 ```
+
+## 外部仓库禁令
+
+- `Jiu-xiao/rmsim` 一律**只读**：严禁修改该仓库任何代码，严禁向其提交/推送任何内容，严禁把它的代码、场地或资产复制进本仓库。
+- `QDU-Robomaster/bsp-webots-autoaim` 上游同样禁止修改与推送；适配代码只放本仓库。
